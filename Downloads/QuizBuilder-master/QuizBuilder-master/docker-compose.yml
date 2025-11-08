@@ -11,7 +11,7 @@ services:
     environment:
       - SPRING_DATASOURCE_URL=jdbc:mysql://db:3306/quiz
       - SPRING_DATASOURCE_USERNAME=root
-      - SPRING_DATASOURCE_PASSWORD=Charan_@2005
+      - SPRING_DATASOURCE_PASSWORD=2003
     depends_on:
       - db
     networks:
