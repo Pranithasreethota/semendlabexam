@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: backend-deployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: backend
+  template:
+    metadata:
+      labels:
+        app: backend
+    spec:
+      containers:
+      - name: backend
+        image: 2300030680/quiz-builder-backend:latest
+        ports:
+        - containerPort: 9096
+        envFrom:
+        - configMapRef:
+            name: quiz-config
